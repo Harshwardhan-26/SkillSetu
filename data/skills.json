@@ -1,0 +1,778 @@
+[
+  {
+    "skill": "Critical Thinking",
+    "domains": [
+      "Software Development",
+      "Data Science"
+    ]
+  },
+  {
+    "skill": "Active Learning",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Complex Problem Solving",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Mathematics",
+    "domains": [
+      "Data Science",
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Data Analysis",
+    "domains": [
+      "Data Science"
+    ]
+  },
+  {
+    "skill": "Network Configuration",
+    "domains": [
+      "Cybersecurity"
+    ]
+  },
+  {
+    "skill": "System Monitoring",
+    "domains": [
+      "Cybersecurity"
+    ]
+  },
+  {
+    "skill": "Element Name",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Programming",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "System Design",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Machine Learning",
+    "domains": [
+      "Data Science"
+    ]
+  },
+  {
+    "skill": "Web Development",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "DevOps Practices",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Cloud Deployment",
+    "domains": [
+      "Cloud Computing"
+    ]
+  },
+  {
+    "skill": "Cybersecurity",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Deep Learning",
+    "domains": [
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "skill": "AI Modeling",
+    "domains": [
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "skill": "Database Management",
+    "domains": [
+      "Data Science"
+    ]
+  },
+  {
+    "skill": "Technical Support",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Server Administration",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Big Data Processing",
+    "domains": [
+      "Data Science"
+    ]
+  },
+  {
+    "skill": "Data Engineering",
+    "domains": [
+      "Data Science"
+    ]
+  },
+  {
+    "skill": "Game Development",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Mobile Development",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Robotics Programming",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Blockchain Development",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Embedded Programming",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Project Management",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "AR/VR Development",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Security Engineering",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "System Reliability",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Data Visualization",
+    "domains": [
+      "Data Science"
+    ]
+  },
+  {
+    "skill": "Computer Vision",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Natural Language Processing",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Automation Scripting",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Software Testing",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Product Development",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "IT Consulting",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "AI Research",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Cloud Architecture",
+    "domains": [
+      "Cloud Computing"
+    ]
+  },
+  {
+    "skill": "Security Architecture",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Backend Development",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Frontend Development",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Full Stack Development",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "IT Training",
+    "domains": [
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "skill": "Dashboard Creation",
+    "domains": [
+      "Data Science"
+    ]
+  },
+  {
+    "skill": "AI Algorithm Design",
+    "domains": [
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "skill": "Information Structuring",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Network Design",
+    "domains": [
+      "Cybersecurity"
+    ]
+  },
+  {
+    "skill": "Technical Documentation",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "IT Auditing",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Digital Transformation",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Software Architecture",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Edge Computing",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Quantum Algorithms",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Computers and Electronics",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Statistics",
+    "domains": [
+      "Data Science"
+    ]
+  },
+  {
+    "skill": "Data Science",
+    "domains": [
+      "Data Science"
+    ]
+  },
+  {
+    "skill": "Telecommunications",
+    "domains": [
+      "Cybersecurity"
+    ]
+  },
+  {
+    "skill": "Network Security",
+    "domains": [
+      "Cybersecurity"
+    ]
+  },
+  {
+    "skill": "Web Technologies",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "DevOps Tools",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Cloud Platforms",
+    "domains": [
+      "Cloud Computing"
+    ]
+  },
+  {
+    "skill": "Cybersecurity Principles",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Machine Learning Theory",
+    "domains": [
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "skill": "Artificial Intelligence",
+    "domains": [
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "skill": "Database Systems",
+    "domains": [
+      "Data Science"
+    ]
+  },
+  {
+    "skill": "Technical Troubleshooting",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Server Systems",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Big Data Technologies",
+    "domains": [
+      "Data Science"
+    ]
+  },
+  {
+    "skill": "Data Warehousing",
+    "domains": [
+      "Data Science"
+    ]
+  },
+  {
+    "skill": "Game Engines",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Mobile Frameworks",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Robotics Systems",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Blockchain Technology",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Embedded Systems",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "Project Planning",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "AR/VR Systems",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Security Protocols",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "System Reliability Engineering",
+    "domains": [
+      "General Technology"
+    ]
+  },
+  {
+    "skill": "JavaScript",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Python",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Git",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "TensorFlow",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Pandas",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Cisco Networking",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Linux",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Wireshark",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Example",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Node.js",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "React",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "TypeScript",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "NumPy",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "PyTorch",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Scikit-learn",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Tableau",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Firewall Configuration",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "HTML",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "CSS",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Next.js",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Vue.js",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Docker",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Kubernetes",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Jenkins",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "AWS",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Microsoft Azure",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Google Cloud",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Terraform",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Kali Linux",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Burp Suite",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Metasploit",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Keras",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "OpenAI API",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Hugging Face",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "MySQL",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "PostgreSQL",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "MongoDB",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Redis",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Helpdesk Software",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Bash",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "PowerShell",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Hadoop",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Spark",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Airflow",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Unity",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Flutter",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "React Native",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "ROS",
+    "domains": [
+      "Software Development"
+    ]
+  },
+  {
+    "skill": "Solidity",
+    "domains": [
+      "Software Development"
+    ]
+  }
+]

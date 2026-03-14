@@ -1,0 +1,57 @@
+O*NET-SOC Code	Title	Description
+15-1252.00	Software Developers	Develop, create, and modify computer applications software.
+15-1211.00	Computer Systems Analysts	Analyze science, engineering, business, and other data processing problems.
+15-1244.00	Network and Computer Systems Administrators	Install and support an organization's computer systems.
+15-2051.00	Data Scientists	Analyze large datasets to discover patterns and insights.
+15-1253.00	Software Quality Assurance Analysts	Test and evaluate software applications.
+O*NET-SOC Code	Title	Description
+15-1252.00	Software Developers	Develop software applications
+15-1253.00	Software QA Analysts	Test software systems
+15-1211.00	Computer Systems Analysts	Analyze IT systems
+15-1244.00	Network Administrators	Maintain network infrastructure
+15-2051.00	Data Scientists	Analyze large datasets
+15-2041.00	Statisticians	Apply statistical methods
+15-1299.01	Web Developers	Build websites and web apps
+15-1299.02	DevOps Engineers	Manage CI/CD pipelines
+15-1299.03	Cloud Engineers	Deploy cloud systems
+15-1299.04	Cybersecurity Analysts	Protect computer networks
+15-1299.05	Machine Learning Engineers	Develop ML models
+15-1299.06	AI Engineers	Develop AI applications
+15-1299.07	Database Administrators	Manage databases
+15-1299.08	IT Support Specialists	Provide technical support
+15-1299.09	System Administrators	Manage servers
+15-1299.10	Big Data Engineers	Process large datasets
+15-1299.11	Data Engineers	Build data pipelines
+15-1299.12	Game Developers	Create video games
+15-1299.13	Mobile Developers	Develop mobile apps
+15-1299.14	Robotics Engineers	Design robotics systems
+15-1299.15	Blockchain Developers	Build blockchain systems
+15-1299.16	Embedded Systems Engineers	Develop embedded systems
+15-1299.17	IT Project Managers	Manage IT projects
+15-1299.18	AR/VR Developers	Create immersive applications
+15-1299.19	Information Security Engineers	Design security solutions
+15-1299.20	Site Reliability Engineers	Ensure system reliability
+15-1299.21	Data Analysts	Analyze business data
+15-1299.22	Computer Vision Engineers	Build vision models
+15-1299.23	NLP Engineers	Process language data
+15-1299.24	Automation Engineers	Automate systems
+15-1299.25	QA Engineers	Test software
+15-1299.26	Product Engineers	Develop digital products
+15-1299.27	IT Consultants	Advise IT strategy
+15-1299.28	Research Scientists	Conduct AI research
+15-1299.29	Cloud Architects	Design cloud systems
+15-1299.30	Security Architects	Design security frameworks
+15-1299.31	Backend Developers	Develop server systems
+15-1299.32	Frontend Developers	Develop user interfaces
+15-1299.33	Full Stack Developers	Develop complete applications
+15-1299.34	IT Trainers	Train IT professionals
+15-1299.35	Data Visualization Specialists	Create visual dashboards
+15-1299.36	AI Researchers	Study artificial intelligence
+15-1299.37	Information Architects	Structure digital information
+15-1299.38	Network Engineers	Design network systems
+15-1299.39	Technical Writers	Write technical documentation
+15-1299.40	IT Auditors	Audit IT systems
+15-1299.41	Digital Transformation Consultants	Improve digital processes
+15-1299.42	Software Architects	Design software systems
+15-1299.43	Edge Computing Engineers	Develop edge systems
+15-1299.44	Quantum Computing Researchers	Study quantum algorithms

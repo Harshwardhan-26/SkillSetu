@@ -1,0 +1,61 @@
+O*NET-SOC Code	Element ID	Element Name	Scale ID	Data Value
+15-1252.00	2.A.1.a	Critical Thinking	IM	4.5
+15-1252.00	2.A.1.b	Active Learning	IM	4.2
+15-1252.00	2.A.1.c	Complex Problem Solving	IM	4.6
+15-2051.00	2.A.1.a	Critical Thinking	IM	4.7
+15-2051.00	2.A.1.b	Mathematics	IM	4.8
+15-2051.00	2.A.1.c	Data Analysis	IM	4.9
+15-1244.00	2.A.1.d	Network Configuration	IM	4.3
+15-1244.00	2.A.1.e	System Monitoring	IM	4.2
+O*NET-SOC Code	Element ID	Element Name	Scale ID	Data Value
+15-1252.00	2.A.1.a	Programming	IM	4.7
+15-1252.00	2.A.1.b	Critical Thinking	IM	4.6
+15-1252.00	2.A.1.c	System Design	IM	4.5
+15-2051.00	2.A.1.d	Data Analysis	IM	4.8
+15-2051.00	2.A.1.e	Machine Learning	IM	4.9
+15-1244.00	2.A.1.f	Network Configuration	IM	4.4
+15-1244.00	2.A.1.g	System Monitoring	IM	4.2
+15-1299.01	2.A.1.h	Web Development	IM	4.6
+15-1299.02	2.A.1.i	DevOps Practices	IM	4.7
+15-1299.03	2.A.1.j	Cloud Deployment	IM	4.8
+15-1299.04	2.A.1.k	Cybersecurity	IM	4.9
+15-1299.05	2.A.1.l	Deep Learning	IM	4.7
+15-1299.06	2.A.1.m	AI Modeling	IM	4.8
+15-1299.07	2.A.1.n	Database Management	IM	4.6
+15-1299.08	2.A.1.o	Technical Support	IM	4.3
+15-1299.09	2.A.1.p	Server Administration	IM	4.4
+15-1299.10	2.A.1.q	Big Data Processing	IM	4.7
+15-1299.11	2.A.1.r	Data Engineering	IM	4.8
+15-1299.12	2.A.1.s	Game Development	IM	4.5
+15-1299.13	2.A.1.t	Mobile Development	IM	4.6
+15-1299.14	2.A.1.u	Robotics Programming	IM	4.5
+15-1299.15	2.A.1.v	Blockchain Development	IM	4.6
+15-1299.16	2.A.1.w	Embedded Programming	IM	4.4
+15-1299.17	2.A.1.x	Project Management	IM	4.3
+15-1299.18	2.A.1.y	AR/VR Development	IM	4.5
+15-1299.19	2.A.1.z	Security Engineering	IM	4.7
+15-1299.20	2.A.1.aa	System Reliability	IM	4.4
+15-1299.21	2.A.1.ab	Data Visualization	IM	4.6
+15-1299.22	2.A.1.ac	Computer Vision	IM	4.7
+15-1299.23	2.A.1.ad	Natural Language Processing	IM	4.8
+15-1299.24	2.A.1.ae	Automation Scripting	IM	4.6
+15-1299.25	2.A.1.af	Software Testing	IM	4.4
+15-1299.26	2.A.1.ag	Product Development	IM	4.3
+15-1299.27	2.A.1.ah	IT Consulting	IM	4.2
+15-1299.28	2.A.1.ai	AI Research	IM	4.9
+15-1299.29	2.A.1.aj	Cloud Architecture	IM	4.7
+15-1299.30	2.A.1.ak	Security Architecture	IM	4.8
+15-1299.31	2.A.1.al	Backend Development	IM	4.6
+15-1299.32	2.A.1.am	Frontend Development	IM	4.5
+15-1299.33	2.A.1.an	Full Stack Development	IM	4.7
+15-1299.34	2.A.1.ao	IT Training	IM	4.2
+15-1299.35	2.A.1.ap	Dashboard Creation	IM	4.4
+15-1299.36	2.A.1.aq	AI Algorithm Design	IM	4.8
+15-1299.37	2.A.1.ar	Information Structuring	IM	4.3
+15-1299.38	2.A.1.as	Network Design	IM	4.5
+15-1299.39	2.A.1.at	Technical Documentation	IM	4.2
+15-1299.40	2.A.1.au	IT Auditing	IM	4.1
+15-1299.41	2.A.1.av	Digital Transformation	IM	4.3
+15-1299.42	2.A.1.aw	Software Architecture	IM	4.8
+15-1299.43	2.A.1.ax	Edge Computing	IM	4.4
+15-1299.44	2.A.1.ay	Quantum Algorithms	IM	4.7

@@ -1,0 +1,34 @@
+O*NET-SOC Code	Element ID	Element Name	Scale ID	Data Value
+15-1252.00	2.C.1.a	Computers and Electronics	IM	4.8
+15-1252.00	2.C.1.b	Mathematics	IM	4.5
+15-2051.00	2.C.1.c	Statistics	IM	4.7
+15-2051.00	2.C.1.d	Data Science	IM	4.9
+15-1244.00	2.C.1.e	Telecommunications	IM	4.4
+15-1244.00	2.C.1.f	Network Security	IM	4.3
+O*NET-SOC Code	Element ID	Element Name	Scale ID	Data Value
+15-1252.00	2.C.1.a	Computers and Electronics	IM	4.8
+15-1252.00	2.C.1.b	Mathematics	IM	4.6
+15-2051.00	2.C.1.c	Statistics	IM	4.9
+15-2051.00	2.C.1.d	Data Science	IM	4.8
+15-1244.00	2.C.1.e	Telecommunications	IM	4.5
+15-1244.00	2.C.1.f	Network Security	IM	4.4
+15-1299.01	2.C.1.g	Web Technologies	IM	4.7
+15-1299.02	2.C.1.h	DevOps Tools	IM	4.6
+15-1299.03	2.C.1.i	Cloud Platforms	IM	4.8
+15-1299.04	2.C.1.j	Cybersecurity Principles	IM	4.7
+15-1299.05	2.C.1.k	Machine Learning Theory	IM	4.9
+15-1299.06	2.C.1.l	Artificial Intelligence	IM	4.8
+15-1299.07	2.C.1.m	Database Systems	IM	4.6
+15-1299.08	2.C.1.n	Technical Troubleshooting	IM	4.3
+15-1299.09	2.C.1.o	Server Systems	IM	4.4
+15-1299.10	2.C.1.p	Big Data Technologies	IM	4.7
+15-1299.11	2.C.1.q	Data Warehousing	IM	4.6
+15-1299.12	2.C.1.r	Game Engines	IM	4.5
+15-1299.13	2.C.1.s	Mobile Frameworks	IM	4.6
+15-1299.14	2.C.1.t	Robotics Systems	IM	4.5
+15-1299.15	2.C.1.u	Blockchain Technology	IM	4.6
+15-1299.16	2.C.1.v	Embedded Systems	IM	4.4
+15-1299.17	2.C.1.w	Project Planning	IM	4.3
+15-1299.18	2.C.1.x	AR/VR Systems	IM	4.5
+15-1299.19	2.C.1.y	Security Protocols	IM	4.7
+15-1299.20	2.C.1.z	System Reliability Engineering	IM	4.6

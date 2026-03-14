@@ -1,0 +1,61 @@
+O*NET-SOC Code	Example
+15-1252.00	JavaScript
+15-1252.00	Python
+15-1252.00	Git
+15-2051.00	Python
+15-2051.00	TensorFlow
+15-2051.00	Pandas
+15-1244.00	Cisco Networking
+15-1244.00	Linux
+15-1244.00	Wireshark
+O*NET-SOC Code	Example
+15-1252.00	Python
+15-1252.00	JavaScript
+15-1252.00	Git
+15-1252.00	Node.js
+15-1252.00	React
+15-1252.00	TypeScript
+15-2051.00	Python
+15-2051.00	Pandas
+15-2051.00	NumPy
+15-2051.00	TensorFlow
+15-2051.00	PyTorch
+15-2051.00	Scikit-learn
+15-2051.00	Tableau
+15-1244.00	Linux
+15-1244.00	Cisco Networking
+15-1244.00	Wireshark
+15-1244.00	Firewall Configuration
+15-1299.01	HTML
+15-1299.01	CSS
+15-1299.01	Next.js
+15-1299.01	Vue.js
+15-1299.02	Docker
+15-1299.02	Kubernetes
+15-1299.02	Jenkins
+15-1299.03	AWS
+15-1299.03	Microsoft Azure
+15-1299.03	Google Cloud
+15-1299.03	Terraform
+15-1299.04	Kali Linux
+15-1299.04	Burp Suite
+15-1299.04	Metasploit
+15-1299.05	TensorFlow
+15-1299.05	Keras
+15-1299.06	OpenAI API
+15-1299.06	Hugging Face
+15-1299.07	MySQL
+15-1299.07	PostgreSQL
+15-1299.07	MongoDB
+15-1299.07	Redis
+15-1299.08	Helpdesk Software
+15-1299.09	Bash
+15-1299.09	PowerShell
+15-1299.10	Hadoop
+15-1299.10	Spark
+15-1299.11	Airflow
+15-1299.12	Unity
+15-1299.13	Flutter
+15-1299.13	React Native
+15-1299.14	ROS
+15-1299.15	Solidity
